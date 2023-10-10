@@ -1,6 +1,6 @@
 # Oyun-Gelistiriciligi-101
 <h1 align="center">
- <img src="https://user-images.githubusercontent.com/45159366/97361059-45151700-185c-11eb-9d12-dae51c79eb8a.png">
+ <img src="![Uploading ka.png…]()">
   <br />
  Game Development Guide
 </h1>
