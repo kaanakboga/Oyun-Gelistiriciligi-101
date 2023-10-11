@@ -1,8 +1,8 @@
 # Oyun-Gelistiriciligi-101
 <h1 align="center">
- <img src="![Uploading ka.png…]()">
+ <img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/5bd66a01-270d-4630-ac59-44a0c14762d8">
   <br />
- Game Development Guide
+ Oyun Geliştirme Kılavuzu
 </h1>
 
 #### yopu can beaslt c9ıonever tih snmarkjddıcy fire ytı a podf in vscone usnig hand exyenispomn markdoıbh fpos  tablw of connenyt game ennigessswsqdssswa ssssa 
@@ -11,13 +11,13 @@
 
 # Başlıklar;
 
-1. [Oyun Motorları](https://github.com/mikeroyal/Game-Development-Guide#game-engines)
+1. [Oyun Motorları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#game-engines)
 
-2. [Oyun Geliştiriciliği Öğrenme Kaynakları](https://github.com/mikeroyal/Game-Development-Guide#game-development-learning-resources)
+2. [Oyun Geliştiriciliği Öğrenme Kaynakları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#game-development-learning-resources)
 
-3. [Oyun Geliştirici Araçları](https://github.com/mikeroyal/Game-Development-Guide#game-development-tools)
+3. [Oyun Geliştirici Araçları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-geli%C5%9Ftirme-ara%C3%A7lar%C4%B1)
 
-4. [Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)](https://github.com/mikeroyal/Game-Development-Guide#augmented-reality-ar--virtual-reality-vr)
+4. [Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#augmented-reality-ar--virtual-reality-vr)
 
 
 <p align="center">
@@ -99,11 +99,9 @@
 # Oyun Geliştirme Araçları
 [Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
-[Unreal Engine](https://www.unrealengine.com) is a game engine developed by Epic Games with the world's most open and advanced real-time 3D creation tool. Continuously evolving to serve not only its original purpose as a state-of-the-art game engine, today it gives creators across industries the freedom and control to deliver cutting-edge content, interactive experiences, and immersive virtual worlds.
+[Unreal Engine](https://www.unrealengine.com) Epic Games tarafından geliştirilen bir oyun motorudur. Oyun geliştiricilerin video oyunları, sanal gerçeklik uygulamaları, simülasyonlar ve diğer interaktif deneyimler oluşturmasına olanak tanır. Unreal Engine, özellikle AAA (yüksek bütçeli) oyunlar için kullanılır ve neredeyse her konsol, PC ve mobil cihaz için yayınlanabilir. Unreal Engine, Blueprint adlı görsel bir programlama dili kullanarak kodlama bilgisi olmayan insanların bile oyunlar oluşturabilmesine izin veren bir yapısı vardır. C++ programlama dili kullanılır.
 
-[Unity](https://unity.com) is a cross-platform game development platform. Use Unity to build high-quality 3D and 2D games, deploy them across mobile, desktop, VR/AR, consoles or the Web, and connect with loyal and enthusiastic players and customers.
-
-[Unigine](https://unigine.com) is a cross-platform game engine designed for development teams (C++/C# programmers, 3D artists) working on interactive 3D apps.
+[Unity](https://unity.com) Unity Technologies tarafından geliştirilen, bir oyunu sıfırdan yapabilmek için gerekli olan tüm bileşenleri içeren dünyanın en popüler oyun motorudur. Farklı platformlarda kullanılabilen Unity, Windows, Mac, Linux ve mobil işletim sistemleri ile uyumlu çalışır. Platformlar arası oyun tasarlama ve geliştirme imkanı sunan Unity, hemen hemen her oyunu yapacak bir oyun motorudur. Ücretsiz ve oldukça esnektir. Unity ile son derece profesyonel oyunlar oluşturulabilir. C# programlama dili kullanılır.
 
 [Panda3D](https://www.panda3d.org/) is a game engine, a framework for 3D rendering and game development for Python and C++ programs, developed by Disney and CMU. Panda3D is open-source and free for any purpose, including commercial ventures.
 
