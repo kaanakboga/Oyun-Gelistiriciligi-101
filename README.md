@@ -9,15 +9,15 @@
 
 **Note: You can easily convert this markdown file to a PDF in [VSCode](https://code.visualstudio.com/) using this handy extension [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf).**
 
-# Table of Contents
+# Başlıklar;
 
-1. [Game Engines](https://github.com/mikeroyal/Game-Development-Guide#game-engines)
+1. [Oyun Motorları](https://github.com/mikeroyal/Game-Development-Guide#game-engines)
 
-2. [Game Development Learning Resources](https://github.com/mikeroyal/Game-Development-Guide#game-development-learning-resources)
+2. [Oyun Geliştiriciliği Öğrenme Kaynakları](https://github.com/mikeroyal/Game-Development-Guide#game-development-learning-resources)
 
-3. [Game Development Tools](https://github.com/mikeroyal/Game-Development-Guide#game-development-tools)
+3. [Oyun Geliştirici Araçları](https://github.com/mikeroyal/Game-Development-Guide#game-development-tools)
 
-4. [Augmented Reality (AR) & Virtual Reality (VR)](https://github.com/mikeroyal/Game-Development-Guide#augmented-reality-ar--virtual-reality-vr)
+4. [Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)](https://github.com/mikeroyal/Game-Development-Guide#augmented-reality-ar--virtual-reality-vr)
 
 
 <p align="center">
@@ -26,80 +26,78 @@
 </p>
 
 # Game Engines
-[Başa Dön](https://github.com/mikeroyal/Game-Development-Guide#table-of-contents)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
-**[Checkout the Unity Engine](https://unity.com/)**
+**[Unity Engine](https://unity.com/)**
 
 <img src="https://user-images.githubusercontent.com/45159366/104788113-3432be00-5746-11eb-99b1-49360669f327.png">
 
 
-**[Checkout the Unreal Engine 4](https://www.unrealengine.com/)**
+**[Unreal Engine 4](https://www.unrealengine.com/)**
 
 <img src="https://user-images.githubusercontent.com/45159366/104788122-37c64500-5746-11eb-8f61-48a69b94582d.png">
 
 
-**[Checkout the CryEngine](https://www.cryengine.com/)**
+**[CryEngine](https://www.cryengine.com/)**
 
 <img src="https://user-images.githubusercontent.com/45159366/104788177-680de380-5746-11eb-9fc2-6d6f0bdc0a82.png">
 
 
-**[Checkout the Godot Engine](https://godotengine.org/)**
+**[Godot Engine](https://godotengine.org/)**
 
-[If you would like to Donate to the Godot Project](https://www.patreon.com/godotengine)
+[Eğer isterseniz Godot Projesine estek olabilirsiniz.](https://www.patreon.com/godotengine)
 
 <img src="https://user-images.githubusercontent.com/45159366/104788134-3f85e980-5746-11eb-94c4-d97165ee888b.jpeg">
 
 
-**[Checkout Blender](https://www.blender.org/)**
+**[Blender](https://www.blender.org/)**
 
-[If you would like to Donate to the Blender Project](https://fund.blender.org/)
+[Eğer isterseniz Blender Projesine destek olabilirsiniz.](https://fund.blender.org/)
 
 <img src="https://user-images.githubusercontent.com/45159366/104788139-401e8000-5746-11eb-9647-058dee01a00e.png">
 
 
-**[Checkout AWS Lumberyard(based on CryEngine)](https://aws.amazon.com/lumberyard/)**
+**[AWS Lumberyard (CryEngine'e dayalı)](https://aws.amazon.com/lumberyard/)**
 
 <img src="https://user-images.githubusercontent.com/45159366/104788145-43b20700-5746-11eb-82f1-1351c3b7e380.png">
 
 
-**[Checkout Game Maker Studio 2](https://www.yoyogames.com/gamemaker)**
+**[Game Maker Studio 2](https://www.yoyogames.com/gamemaker)**
 
 <img src="https://user-images.githubusercontent.com/45159366/104788147-44e33400-5746-11eb-879a-bc6239c98ce4.jpg">
 
 
 # Game Development Learning Resources
-[Başa Dön](https://github.com/mikeroyal/Game-Development-Guide#table-of-contents)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
-[Unreal Online Learning](https://www.unrealengine.com/en-US/onlinelearning-courses) is a free learning platform that offers hands-on video courses and guided learning paths.
+[Unreal Çevrimiçi Kurs](https://www.unrealengine.com/en-US/onlinelearning-courses) uygulamalı video kursları ve rehberli öğrenme yolları sunan ücretsiz bir öğrenme platformudur.
 
-[Unreal Engine Authorized Training Program](https://www.unrealengine.com/en-US/training-partners)
+[Unreal Engine Yetkili Eğitim Programı](https://www.unrealengine.com/en-US/training-partners)
 
-[Unreal Engine for education](https://www.unrealengine.com/en-US/education/)
+[Unreal Engine Eğitim & Simulasyon](https://www.unrealengine.com/en-US/industry/training-simulation)
 
-[Unreal Engine Training & Simulation](https://www.unrealengine.com/en-US/industry/training-simulation)
+[Unity Sertifika](https://unity.com/products/unity-certifications)
 
-[Unity Certifications](https://unity.com/products/unity-certifications)
+[Autodesk (Oyun)](https://www.autodesk.com/campaigns/autodesk-for-games)
 
-[Autodesk for Games](https://www.autodesk.com/campaigns/autodesk-for-games)
+[DirectX 12 Ultimate ile başlayın](https://devblogs.microsoft.com/directx/directx-12-ultimate-getting-started-guide/)
 
-[Getting Started with DirectX 12 Ultimate](https://devblogs.microsoft.com/directx/directx-12-ultimate-getting-started-guide/)
+[Vulkan ile başlayın](https://www.khronos.org/vulkan/)
 
-[Getting Started with Vulkan](https://www.khronos.org/vulkan/)
+[Apple Metal ile başlayın](https://developer.apple.com/metal/)
 
-[Getting Started with Apple Metal](https://developer.apple.com/metal/)
+[Udemy'den Çevrimiçi Oyun Tasarımı Kursları](https://www.udemy.com/courses/Design/Game-Design/)
 
-[Game Design Online Courses from Udemy](https://www.udemy.com/courses/Design/Game-Design/)
+[Skillshare'den Çevrimiçi Oyun Tasarımı Kursları](https://www.skillshare.com/browse/game-design)
 
-[Game Design Online Courses from Skillshare](https://www.skillshare.com/browse/game-design)
+[edX'ten Çevrimiçi Kurslar ve Derslerle Oyun Tasarımını Öğrenin](https://www.edx.org/learn/game-design)
 
-[Learn Game Design with Online Courses and Classes from edX](https://www.edx.org/learn/game-design)
+[Coursera'dan Oyun Tasarımı Kursları](https://www.coursera.org/courses?query=game%20design)
 
-[Game Design Courses from Coursera](https://www.coursera.org/courses?query=game%20design)
+[Coursera'dan Oyun Tasarımı ve Geliştirme Uzmanlık Kursu](https://www.coursera.org/specializations/game-development)
 
-[Game Design and Development Specialization Course from Coursera](https://www.coursera.org/specializations/game-development)
-
-# Game Development Tools
-[Başa Dön](https://github.com/mikeroyal/Game-Development-Guide#table-of-contents)
+# Oyun Geliştirme Araçları
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
 [Unreal Engine](https://www.unrealengine.com) is a game engine developed by Epic Games with the world's most open and advanced real-time 3D creation tool. Continuously evolving to serve not only its original purpose as a state-of-the-art game engine, today it gives creators across industries the freedom and control to deliver cutting-edge content, interactive experiences, and immersive virtual worlds.
 
@@ -220,7 +218,7 @@
 
 # Augmented Reality (AR) & Virtual Reality (VR)
 
-[Başa Dön](https://github.com/mikeroyal/Game-Development-Guide#table-of-contents)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
 [Vuforia](https://developer.vuforia.com/) is a comprehensive, scalable enterprise AR platform. Our wide-ranging solution suite ensures that we can provide the right AR technology to every customer based on their business needs.
 
@@ -290,6 +288,6 @@ Valve Index VR Headset. Source: [Steam](https://store.steampowered.com/valveinde
 
 
 ## License
-[Başa Dön](https://github.com/mikeroyal/Game-Development-Guide#table-of-contents)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
 Distributed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) Public License](https://creativecommons.org/licenses/by/4.0/).
