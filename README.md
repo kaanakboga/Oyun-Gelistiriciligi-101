@@ -1,6 +1,7 @@
 # Oyun-Gelistiriciligi-101
 <h1 align="center">
- <img src="![Uploading ka.png…]()">
+ <img src="![![2cb5eb126055273 6125c7fd137c8](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/5bd66a01-270d-4630-ac59-44a0c14762d8)
+]()">
   <br />
  Game Development Guide
 </h1>
