@@ -7,9 +7,7 @@
 
 #### Başlıkları kullanarak bilgilere daha kolay erişebilirsiniz. 
 
-**Note: You can easily convert this markdown file to a PDF in [VSCode](https://code.visualstudio.com/) using this handy extension [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf).**
-
-# Başlıklar;
+# Başlıklar
 
 1. [Oyun Motorları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#game-engines)
 
