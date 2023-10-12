@@ -24,7 +24,7 @@
 </p>
 
 # Oyun Motorları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
 
 **[Unity Engine](https://unity.com/)**
 
@@ -66,7 +66,7 @@
 
 
 # Oyun Geliştiriciliği Öğrenme Kaynakları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
 
 [Unreal Çevrimiçi Kurs](https://www.unrealengine.com/en-US/onlinelearning-courses) uygulamalı video kursları ve rehberli öğrenme yolları sunan ücretsiz bir öğrenme platformudur.
 
@@ -95,7 +95,7 @@
 [Coursera'dan Oyun Tasarımı ve Geliştirme Uzmanlık Kursu](https://www.coursera.org/specializations/game-development)
 
 # Oyun Geliştirme Araçları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
 
 [Unreal Engine](https://www.unrealengine.com) Epic Games tarafından geliştirilen bir oyun motorudur. Oyun geliştiricilerin video oyunları, sanal gerçeklik uygulamaları, simülasyonlar ve diğer interaktif deneyimler oluşturmasına olanak tanır. Unreal Engine, özellikle AAA (yüksek bütçeli) oyunlar için kullanılır ve neredeyse her konsol, PC ve mobil cihaz için yayınlanabilir. Unreal Engine, Blueprint adlı görsel bir programlama dili kullanarak kodlama bilgisi olmayan insanların bile oyunlar oluşturabilmesine izin veren bir yapısı vardır. C++ programlama dili kullanılır.
 
@@ -214,7 +214,7 @@
 
 # Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)
 
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
 
 [Vuforia](https://developer.vuforia.com/) is a comprehensive, scalable enterprise AR platform. Our wide-ranging solution suite ensures that we can provide the right AR technology to every customer based on their business needs.
 
@@ -284,6 +284,6 @@ Valve Index VR Headset. Source: [Steam](https://store.steampowered.com/valveinde
 
 
 ## License
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
 
 Distributed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) Public License](https://creativecommons.org/licenses/by/4.0/).
