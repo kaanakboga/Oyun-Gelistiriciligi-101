@@ -101,15 +101,15 @@
 
 [Unity](https://unity.com) Unity Technologies tarafından geliştirilen, bir oyunu sıfırdan yapabilmek için gerekli olan tüm bileşenleri içeren dünyanın en popüler oyun motorudur. Farklı platformlarda kullanılabilen Unity, Windows, Mac, Linux ve mobil işletim sistemleri ile uyumlu çalışır. Platformlar arası oyun tasarlama ve geliştirme imkanı sunan Unity, hemen hemen her oyunu yapacak bir oyun motorudur. Ücretsiz ve oldukça esnektir. Unity ile son derece profesyonel oyunlar oluşturulabilir. C# programlama dili kullanılır.
 
-[Panda3D](https://www.panda3d.org/) is a game engine, a framework for 3D rendering and game development for Python and C++ programs, developed by Disney and CMU. Panda3D is open-source and free for any purpose, including commercial ventures.
+[Panda3D](https://www.panda3d.org/) Disney ve CMU tarafından geliştirilen, Python ve C++ programları için 3D oluşturma ve oyun geliştirme çerçevesi olan bir oyun motorudur. Açık kaynak kodludur ve ticari girişimler de dahil olmak üzere her türlü amaç için ücretsizdir.
 
-[Source 2](https://developer.valvesoftware.com/wiki/Source_2) is a 3D video game engine in development by Valve as a successor to Source. It is used in Dota 2, Artifact, Dota Underlords, parts of The Lab, SteamVR Home, and Half-Life: Alyx.
+[Source 2](https://developer.valvesoftware.com/wiki/Source_2) Source'un hali hazırda Valve tarafından geliştirilmekte olan bir 3D video oyunu motorudur. Dota 2, Artifact, Dota Underlords, The Lab'ın bazı bölümleri, SteamVR Home ve Half-Life: Alyx'te kullanılmıştır.
 
-[Havok](https://www.havok.com/) is a middleware software suite that provides a realistic physics engine component and related functions to video games. It is supported  and optimized across all major platforms, including Nintendo Switch, PlayStation®, Stadia, and Xbox. Along with integrations for Unity and Unreal Engine and are used in countless proprietary game engines.
+[Havok](https://www.havok.com/) gerçekçi bir fizik motoru bileşeni ve video oyunlarıyla ilgili işlevler sağlayan bir ara yazılım yazılım paketidir. Nintendo Switch, PlayStation®, Stadia ve Xbox dahil tüm önemli platformlarda desteklenir ve optimize edilir. Unity ve Unreal Engine entegrasyonlarıyla birlikte sayısız özel oyun motorunda kullanılmaktadır.
 
-[Maya®](https://www.autodesk.com/products/maya/overview) is a 3D computer animation, modeling, simulation, and rendering software that can create realistic effects from explosions to cloth simulation.
+[Maya®](https://www.autodesk.com/products/maya/overview) patlamalardan kumaş simülasyonuna kadar gerçekçi efektler yaratabilen 3 boyutlu bilgisayar animasyonu, modelleme, simülasyon ve render yazılımıdır.
 
-[Maya LT™](https://www.autodesk.com/products/maya-lt/overview) is a game design software for indie game makers that can create and animate realistic-looking characters, props, and environments using the sophisticated 3D modeling and animation tools.
+[Maya LT™](https://www.autodesk.com/products/maya-lt/overview) gelişmiş 3D modelleme ve animasyon araçlarını kullanarak gerçekçi görünen karakterler, aksesuarlar ve ortamlar yaratabilen ve canlandırabilen, bağımsız oyun yapımcılarına yönelik bir oyun tasarım yazılımıdır.
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/45159366/122687226-2a682780-d1ca-11eb-9408-4b32ddc7d493.png">
