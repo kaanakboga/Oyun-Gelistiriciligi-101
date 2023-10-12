@@ -9,13 +9,13 @@
 
 # Başlıklar
 
-1. [Oyun Motorları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#game-engines)
+1. [Oyun Motorları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-motorlar%C4%B1)
 
-2. [Oyun Geliştiriciliği Öğrenme Kaynakları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#game-development-learning-resources)
+2. [Oyun Geliştiriciliği Öğrenme Kaynakları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-geli%C5%9Ftiricili%C4%9Fi-%C3%B6%C4%9Frenme-kaynaklar%C4%B1)
 
 3. [Oyun Geliştirici Araçları](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-geli%C5%9Ftirme-ara%C3%A7lar%C4%B1)
 
-4. [Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#augmented-reality-ar--virtual-reality-vr)
+4. [Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#artt%C4%B1r%C4%B1lm%C4%B1%C5%9F-ger%C3%A7eklik-ar--yapay-zeka-vr)
 
 
 <p align="center">
@@ -212,7 +212,7 @@
 
 [GameBlocks](https://www.gameblocks.com/) is a Server Side Anti-Cheat & Middleware software.
 
-# rttırılmış Gerçeklik (AR) & Yapay Zeka (VR)
+# Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)
 
 [Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
