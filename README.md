@@ -23,7 +23,7 @@
   <br />
 </p>
 
-# Game Engines
+# Oyun Motorları
 [Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
 **[Unity Engine](https://unity.com/)**
@@ -65,7 +65,7 @@
 <img src="https://user-images.githubusercontent.com/45159366/104788147-44e33400-5746-11eb-879a-bc6239c98ce4.jpg">
 
 
-# Game Development Learning Resources
+# Oyun Geliştiriciliği Öğrenme Kaynakları
 [Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
 [Unreal Çevrimiçi Kurs](https://www.unrealengine.com/en-US/onlinelearning-courses) uygulamalı video kursları ve rehberli öğrenme yolları sunan ücretsiz bir öğrenme platformudur.
@@ -212,7 +212,7 @@
 
 [GameBlocks](https://www.gameblocks.com/) is a Server Side Anti-Cheat & Middleware software.
 
-# Augmented Reality (AR) & Virtual Reality (VR)
+# rttırılmış Gerçeklik (AR) & Yapay Zeka (VR)
 
 [Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101)
 
