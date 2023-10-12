@@ -5,7 +5,7 @@
  Oyun Geliştirme Kılavuzu
 </h1>
 
-#### yopu can beaslt c9ıonever tih snmarkjddıcy fire ytı a podf in vscone usnig hand exyenispomn markdoıbh fpos  tablw of connenyt game ennigessswsqdssswa ssssa 
+#### Başlıkları kullanarak bilgilere daha kolay erişebilirsiniz. 
 
 **Note: You can easily convert this markdown file to a PDF in [VSCode](https://code.visualstudio.com/) using this handy extension [Markdown PDF](https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf).**
 
