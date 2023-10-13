@@ -1,4 +1,4 @@
-# Oyun-Gelistiriciligi-101
+# Oyun-Gelistirme Kılavuzu
 <h1 align="center">
  <img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/7b3546be-1d16-47f4-866e-7ce0048025ea">
   <br />
