@@ -24,7 +24,7 @@
 </p>
 
 # Oyun Motorları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#----oyun-geli%C5%9Ftirme-k%C4%B1lavuzu)
 
 **[Unity Engine](https://unity.com/)**
 
@@ -33,40 +33,39 @@
 
 **[Unreal Engine 4](https://www.unrealengine.com/)**
 
-<img src="https://user-images.githubusercontent.com/45159366/104788122-37c64500-5746-11eb-8f61-48a69b94582d.png">
-
+<img src="ttps://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/d4cb918d-7fa2-487e-b2ec-3d64440684a1
 
 **[CryEngine](https://www.cryengine.com/)**
 
-<img src="https://user-images.githubusercontent.com/45159366/104788177-680de380-5746-11eb-9fc2-6d6f0bdc0a82.png">
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/24b82bfe-8aac-4c77-9906-d0e99130c9e0 ">
 
 
 **[Godot Engine](https://godotengine.org/)**
 
 [Eğer isterseniz Godot Projesine estek olabilirsiniz.](https://www.patreon.com/godotengine)
 
-<img src="https://user-images.githubusercontent.com/45159366/104788134-3f85e980-5746-11eb-94c4-d97165ee888b.jpeg">
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/1c9b888b-a677-4919-86e4-83c33668ce28">
 
 
 **[Blender](https://www.blender.org/)**
 
 [Eğer isterseniz Blender Projesine destek olabilirsiniz.](https://fund.blender.org/)
 
-<img src="https://user-images.githubusercontent.com/45159366/104788139-401e8000-5746-11eb-9647-058dee01a00e.png">
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/b8e571c8-67c1-4e5a-be57-4308bc880492">
 
 
 **[AWS Lumberyard (CryEngine'e dayalı)](https://aws.amazon.com/lumberyard/)**
 
-<img src="https://user-images.githubusercontent.com/45159366/104788145-43b20700-5746-11eb-82f1-1351c3b7e380.png">
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/22659215-8549-4ff3-8ad6-c64d3740d169">
 
 
 **[Game Maker Studio 2](https://www.yoyogames.com/gamemaker)**
 
-<img src="https://user-images.githubusercontent.com/45159366/104788147-44e33400-5746-11eb-879a-bc6239c98ce4.jpg">
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/5bc2d829-32c5-4c0b-a30c-d1eed55a652d">
 
 
 # Oyun Geliştiriciliği Öğrenme Kaynakları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#----oyun-geli%C5%9Ftirme-k%C4%B1lavuzu)
 
 [Unreal Çevrimiçi Kurs](https://www.unrealengine.com/en-US/onlinelearning-courses) uygulamalı video kursları ve rehberli öğrenme yolları sunan ücretsiz bir öğrenme platformudur.
 
@@ -95,7 +94,7 @@
 [Coursera'dan Oyun Tasarımı ve Geliştirme Uzmanlık Kursu](https://www.coursera.org/specializations/game-development)
 
 # Oyun Geliştirme Araçları
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#----oyun-geli%C5%9Ftirme-k%C4%B1lavuzu)
 
 [Unreal Engine](https://www.unrealengine.com) Epic Games tarafından geliştirilen bir oyun motorudur. Oyun geliştiricilerin video oyunları, sanal gerçeklik uygulamaları, simülasyonlar ve diğer interaktif deneyimler oluşturmasına olanak tanır. Unreal Engine, özellikle AAA (yüksek bütçeli) oyunlar için kullanılır ve neredeyse her konsol, PC ve mobil cihaz için yayınlanabilir. Unreal Engine, Blueprint adlı görsel bir programlama dili kullanarak kodlama bilgisi olmayan insanların bile oyunlar oluşturabilmesine izin veren bir yapısı vardır. C++ programlama dili kullanılır.
 
@@ -214,7 +213,7 @@
 
 # Arttırılmış Gerçeklik (AR) & Yapay Zeka (VR)
 
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#----oyun-geli%C5%9Ftirme-k%C4%B1lavuzu)
 
 [Vuforia](https://developer.vuforia.com/) is a comprehensive, scalable enterprise AR platform. Our wide-ranging solution suite ensures that we can provide the right AR technology to every customer based on their business needs.
 
@@ -284,6 +283,6 @@ Valve Index VR Headset. Source: [Steam](https://store.steampowered.com/valveinde
 
 
 ## License
-[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#oyun-gelistiriciligi-101)
+[Başa Dön](https://github.com/kaanakboga/Oyun-Gelistiriciligi-101#----oyun-geli%C5%9Ftirme-k%C4%B1lavuzu)
 
 Distributed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) Public License](https://creativecommons.org/licenses/by/4.0/).
