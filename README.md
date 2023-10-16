@@ -33,7 +33,7 @@
 
 **[Unreal Engine 4](https://www.unrealengine.com/)**
 
-<img src="ttps://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/d4cb918d-7fa2-487e-b2ec-3d64440684a1
+<img src="https://github.com/kaanakboga/Oyun-Gelistiriciligi-101/assets/42218969/d4cb918d-7fa2-487e-b2ec-3d64440684a1
 
 **[CryEngine](https://www.cryengine.com/)**
 
